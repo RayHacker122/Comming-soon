@@ -245,6 +245,42 @@ body.coming-soon-page {
   .cs-brand-sub { margin-top: 7px; font-size: .5rem; letter-spacing: .25em; padding-left: .25em; }
 }
 
+  .contact-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    margin-top: 65px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #665344;
+    flex-wrap: wrap;
+}
+
+.contact-info a {
+    text-decoration: none;
+    color: inherit;
+    transition: opacity 0.3s ease;
+}
+
+.contact-info a:hover {
+    opacity: 0.65;
+}
+
+.contact-divider {
+    width: 1px;
+    height: 17px;
+    background-color: #b9a47b;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .contact-info {
+        gap: 12px;
+        font-size: 13px;
+    }
+}
+
 </style>
 </head><body class="coming-soon-page">
   <div class="cs-page">
@@ -269,7 +305,17 @@ body.coming-soon-page {
           Something special is taking shape.<br>
           We look forward to welcoming you soon.
         </p>
-         <h2 class="cs-description"> ✉️: thecoco@thecocohotels.com </br> ☎️: 9871555221</h2>
+        <div class="contact-info">
+    <a href="mailto:thecoco@thecocohotels.com">
+        ✉ thecoco@thecocohotels.com
+    </a>
+
+    <span class="contact-divider"></span>
+
+    <a href="tel:9871555221">
+        ☎ 9871555221
+    </a>
+</div>
       </section>
     </main>
 
